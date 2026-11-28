@@ -6,6 +6,8 @@ It is intended for store owners and SEO teams who want filtered category pages t
 
 Product page: [kishansavaliya.com/magento-2-filter-seo.html](https://kishansavaliya.com/magento-2-filter-seo.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Admin configuration](docs/admin-configuration.png)
 
 ## Features
@@ -205,7 +207,7 @@ The tables `panth_seo_filter_rewrite` and `panth_seo_category_filter_meta` and t
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-filter-seo.html](https://kishansavaliya.com/magento-2-filter-seo.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-filter-seo/issues](https://github.com/mage2sk/module-filter-seo/issues)
 
