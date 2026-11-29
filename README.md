@@ -207,7 +207,7 @@ The tables `panth_seo_filter_rewrite` and `panth_seo_category_filter_meta` and t
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-filter-seo.html](https://kishansavaliya.com/magento-2-filter-seo.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-filter-seo/issues](https://github.com/mage2sk/module-filter-seo/issues)
 
